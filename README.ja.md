@@ -11,7 +11,7 @@
 [![PDF](https://img.shields.io/badge/PDF-download-22c55e?style=flat-square&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
 [![Portfolio](https://img.shields.io/badge/portfolio-visit-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://serennity007.github.io/Serennity007-portfolio/)
 
-> 北京理工大学 人工智能学院の修士課程（2026 → 2029）に在籍し、エージェント協調・エージェントセキュリティ・マルチモーダル LLM の安全性を研究しています。**CCF BigData 2025** で LLM による司法判決予測に関する筆頭著者論文を発表。学部では **1/69**、GPA **4.14/5**。GitHub で **355 個の公開リポジトリ**、**51 Star** の Agent Skills プロジェクト、4 つの npm CLI ツールを維持しています。
+> 北京理工大学 人工智能学院の修士課程（2026 → 2029）に在籍し、エージェント協調・エージェントセキュリティ・マルチモーダル LLM の安全性を研究しています。**LLM による司法判決予測**の筆頭著者研究。学部では **1/69**、GPA **4.14/5**。GitHub で **355 個の公開リポジトリ**、**51 Star** の Agent Skills プロジェクト、4 つの npm CLI ツールを維持しています。
 
 **ダウンロード：** [PDF](resume.pdf) · [印刷用 HTML](index.html) · [JSON](data/resume.json) · [ポートフォリオ](https://serennity007.github.io/Serennity007-portfolio/)
 
@@ -68,7 +68,7 @@
 - 7B LLM で犯罪構成要素を抽出し、**Milvus** による判例検索と法令マッチングを駆動。
 - 複数ソースの検索結果をコンテキストに構成し、30B LLM で判決予測を生成。
 
-**論文：** **CCF BigData 2025** 筆頭著者（LLM による司法判決予測）。
+**論文：** 筆頭著者論文（2025）、LLM による司法判決予測（知識・経験デュアルトラック検索と推論）。
 
 ### マルチモーダル LLM の安全アライメント
 

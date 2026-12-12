@@ -12,7 +12,7 @@
 [![Resume PDF](https://img.shields.io/badge/PDF-download-22c55e?style=flat-square&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
 [![Portfolio](https://img.shields.io/badge/portfolio-visit-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://serennity007.github.io/Serennity007-portfolio/)
 
-> M.S. student in Intelligent Science & Technology at **Beijing Institute of Technology** (2026 → 2029), working on agent collaboration, agent security and multimodal LLM safety. First-author paper at **CCF BigData 2025** on LLM-based legal judgment prediction. Ranked **1/69** in my undergraduate major with a **4.14/5** GPA. I maintain **355 public repositories**, including a **51-star** Agent Skills project and four npm CLI tools.
+> M.S. student in Intelligent Science & Technology at **Beijing Institute of Technology** (2026 → 2029), working on agent collaboration, agent security and multimodal LLM safety. First-author research on **LLM-based legal judgment prediction**. Ranked **1/69** in my undergraduate major with a **4.14/5** GPA. I maintain **355 public repositories**, including a **51-star** Agent Skills project and four npm CLI tools.
 
 **Download:** [PDF](resume.pdf) · [Print-ready HTML](index.html) · [JSON data](data/resume.json) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Blog](https://github.com/Serennity007/blog)
 
@@ -69,7 +69,7 @@
 - Used a 7B LLM to extract criminal elements, driving **Milvus** precedent retrieval and statute matching.
 - Organised multi-source evidence into the model context and called a 30B LLM for judgment prediction.
 
-**Publication:** first-author paper at **CCF BigData 2025** — knowledge–experience dual-track retrieval and reasoning for judicial judgment prediction.
+**Publication:** first-author paper (2025) — knowledge–experience dual-track retrieval and reasoning for judicial judgment prediction.
 
 ### Multimodal LLM Safety Alignment
 

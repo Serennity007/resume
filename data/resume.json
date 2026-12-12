@@ -8,7 +8,7 @@
     "location": "Beijing, China",
     "github": "https://github.com/Serennity007",
     "website": "https://serennity007.github.io/Serennity007-portfolio/",
-    "summary": "M.S. student in Intelligent Science & Technology at Beijing Institute of Technology, working on agent collaboration, agent security and multimodal LLM safety. First-author paper at CCF BigData 2025 on LLM-based legal judgment prediction. Ranked 1/69 in my undergraduate major with a 4.14/5 GPA. I maintain 355 public repositories, including a 51-star Agent Skills project and four npm CLI tools."
+    "summary": "M.S. student in Intelligent Science & Technology at Beijing Institute of Technology, working on agent collaboration, agent security and multimodal LLM safety. First-author research on LLM-based legal judgment prediction. Ranked 1/69 in my undergraduate major with a 4.14/5 GPA. I maintain 355 public repositories, including a 51-star Agent Skills project and four npm CLI tools."
   },
   "stats": [
     { "value": "1 / 69", "label": "Undergraduate rank" },
@@ -81,7 +81,7 @@
   "publications": [
     {
       "title": "First-author paper on LLM-based legal judgment prediction",
-      "venue": "CCF BigData 2025",
+      "venue": "2025",
       "note": "Knowledge–experience dual-track retrieval and reasoning for judicial judgment prediction."
     }
   ],

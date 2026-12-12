@@ -12,7 +12,7 @@
 [![PDF](https://img.shields.io/badge/PDF-下载-22c55e?style=flat-square&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
 [![Portfolio](https://img.shields.io/badge/个人主页-访问-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://serennity007.github.io/Serennity007-portfolio/)
 
-> 北京理工大学人工智能学院**智能科学与技术**学术硕士（2026 → 2029），研究方向为智能体协作、智能体安全与多模态大模型安全。**CCF BigData 2025** 一作论文，方向为大语言模型司法判决预测。本科加权排名 **1/69**、GPA **4.14/5**。维护 **355 个公开仓库**，包括一个 **51 Star** 的 Agent Skills 项目和 4 个 npm CLI 工具。
+> 北京理工大学人工智能学院**智能科学与技术**学术硕士（2026 → 2029），研究方向为智能体协作、智能体安全与多模态大模型安全。**大语言模型司法判决预测**方向一作研究。本科加权排名 **1/69**、GPA **4.14/5**。维护 **355 个公开仓库**，包括一个 **51 Star** 的 Agent Skills 项目和 4 个 npm CLI 工具。
 
 **下载：** [PDF 简历](resume.pdf) · [可打印网页版](index.html) · [JSON 数据](data/resume.json) · [个人主页](https://serennity007.github.io/Serennity007-portfolio/) · [博客](https://github.com/Serennity007/blog)
 
@@ -69,7 +69,7 @@
 - 使用 7B LLM 提取犯罪构成要素，驱动 **Milvus** 先例检索与法律条文匹配。
 - 将多源检索结果组织为模型上下文，调用 30B LLM 生成综合判决预测。
 
-**论文：** **CCF BigData 2025** 第一作者，主题为大语言模型司法判决预测中的知识-经验双轨检索与推理。
+**论文：** 第一作者论文（2025），主题为大语言模型司法判决预测中的知识-经验双轨检索与推理。
 
 ### 多模态大语言模型安全对齐
 
