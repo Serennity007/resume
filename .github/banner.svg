@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Liang Zhengtao — Resume">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070b16"/>
+      <stop offset="1" stop-color="#0c1226"/>
+    </linearGradient>
+    <linearGradient id="name" x1="80" y1="110" x2="640" y2="170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbff"/>
+      <stop offset="0.6" stop-color="#9fe9ff"/>
+      <stop offset="1" stop-color="#c9b8ff"/>
+    </linearGradient>
+    <linearGradient id="line" x1="80" y1="0" x2="1120" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00d4ff"/>
+      <stop offset="0.5" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#00d4ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(1020 90) rotate(140) scale(360 300)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7c5cff" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" stroke="#9bb8ff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <path d="M0 272 L1200 202" stroke="url(#line)" stroke-opacity="0.2" stroke-width="1"/>
+
+  <g font-family="'Segoe UI', 'Microsoft YaHei', Arial, sans-serif">
+    <g transform="translate(80 48)">
+      <rect x="0" y="0" width="188" height="28" rx="14" fill="#00d4ff" fill-opacity="0.07"/>
+      <rect x="0.5" y="0.5" width="187" height="27" rx="13.5" stroke="#00d4ff" stroke-opacity="0.32"/>
+      <circle cx="16" cy="14" r="3.5" fill="#00d4ff"/>
+      <text x="28" y="19" fill="#9fe9ff" font-size="11.5" font-weight="600" letter-spacing="2">RESUME · 2026</text>
+    </g>
+
+    <text x="80" y="136" fill="url(#name)" font-size="58" font-weight="800" letter-spacing="-1.6">Liang Zhengtao</text>
+    <text x="430" y="134" fill="#8fa3c9" font-size="24" font-weight="500" letter-spacing="0.5">梁正涛</text>
+
+    <text x="82" y="172" fill="#c7d2ee" font-size="18" letter-spacing="0.3">AI Research · LLM Agents · RAG · Open Source</text>
+
+    <g transform="translate(82 198)" font-size="11.5" font-weight="600">
+      <g>
+        <rect x="0" y="0" width="132" height="30" rx="7" fill="#ffffff" fill-opacity="0.035"/>
+        <rect x="0.5" y="0.5" width="131" height="29" rx="6.5" stroke="#8fe8ff" stroke-opacity="0.2"/>
+        <text x="14" y="19" fill="#8fe8ff">BIT M.S. · 2029</text>
+      </g>
+      <g transform="translate(144 0)">
+        <rect x="0" y="0" width="122" height="30" rx="7" fill="#ffffff" fill-opacity="0.035"/>
+        <rect x="0.5" y="0.5" width="121" height="29" rx="6.5" stroke="#b79cff" stroke-opacity="0.2"/>
+        <text x="14" y="19" fill="#c9b8ff">GPA 4.14 / 5</text>
+      </g>
+      <g transform="translate(278 0)">
+        <rect x="0" y="0" width="118" height="30" rx="7" fill="#ffffff" fill-opacity="0.035"/>
+        <rect x="0.5" y="0.5" width="117" height="29" rx="6.5" stroke="#7effc4" stroke-opacity="0.2"/>
+        <text x="14" y="19" fill="#8fffd0">RANK 1 / 69</text>
+      </g>
+      <g transform="translate(408 0)">
+        <rect x="0" y="0" width="136" height="30" rx="7" fill="#ffffff" fill-opacity="0.035"/>
+        <rect x="0.5" y="0.5" width="135" height="29" rx="6.5" stroke="#ffd479" stroke-opacity="0.2"/>
+        <text x="14" y="19" fill="#ffe0a3">355 PUBLIC REPOS</text>
+      </g>
+    </g>
+
+    <g transform="translate(80 264)" font-size="11.5" fill="#7f8bab" font-family="'Cascadia Code', Consolas, monospace">
+      <text x="0" y="0">github.com/Serennity007  ·  1392452425a@gmail.com  ·  Beijing, China</text>
+    </g>
+
+    <g transform="translate(1000 86)">
+      <rect x="0" y="0" width="120" height="120" rx="26" fill="#ffffff" fill-opacity="0.03"/>
+      <rect x="0.5" y="0.5" width="119" height="119" rx="25.5" stroke="#00d4ff" stroke-opacity="0.25"/>
+      <text x="60" y="78" text-anchor="middle" fill="#9fe9ff" font-size="44" font-weight="800" font-family="'Segoe UI', Arial, sans-serif" letter-spacing="-2">LZ</text>
+    </g>
+  </g>
+</svg>

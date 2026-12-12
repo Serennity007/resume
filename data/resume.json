@@ -1,0 +1,200 @@
+{
+  "basics": {
+    "name": "Liang Zhengtao",
+    "name_zh": "梁正涛",
+    "label": "AI Research · LLM Agents · RAG · Open Source",
+    "email": "1392452425a@gmail.com",
+    "phone": "+86 176 8426 9881",
+    "location": "Beijing, China",
+    "github": "https://github.com/Serennity007",
+    "website": "https://serennity007.github.io/Serennity007-portfolio/",
+    "summary": "M.S. student in Intelligent Science & Technology at Beijing Institute of Technology, working on agent collaboration, agent security and multimodal LLM safety. First-author paper at CCF BigData 2025 on LLM-based legal judgment prediction. Ranked 1/69 in my undergraduate major with a 4.14/5 GPA. I maintain 355 public repositories, including a 51-star Agent Skills project and four npm CLI tools."
+  },
+  "stats": [
+    { "value": "1 / 69", "label": "Undergraduate rank" },
+    { "value": "4.14 / 5", "label": "GPA" },
+    { "value": "355", "label": "Public repositories" },
+    { "value": "51 ★", "label": "Flagship project" }
+  ],
+  "education": [
+    {
+      "school": "Beijing Institute of Technology",
+      "school_zh": "北京理工大学",
+      "degree": "M.S. in Intelligent Science & Technology",
+      "period": "Sep 2026 – Jun 2029 (expected)",
+      "details": [
+        "School of Artificial Intelligence; research on agent collaboration, agent security and multimodal LLM safety.",
+        "Chair of the Graduate Student Union, School of Artificial Intelligence."
+      ]
+    },
+    {
+      "school": "Guizhou University",
+      "school_zh": "贵州大学",
+      "degree": "B.Eng. in Artificial Intelligence",
+      "period": "Sep 2022 – Jun 2026",
+      "details": [
+        "College of Computer Science and Technology (Guizhou School of Confidentiality).",
+        "Weighted average rank 1/69; comprehensive assessment rank 1/69; GPA 4.14/5.",
+        "IELTS 6.5; CET-6 572."
+      ]
+    },
+    {
+      "school": "National University of Singapore",
+      "school_zh": "新加坡国立大学",
+      "degree": "Summer Programme — AI Foundations & Computational Finance",
+      "period": "Jul 2023 – Aug 2023",
+      "details": [
+        "Selected for the Guizhou “Thousand Talents Overseas Study Programme” with a dedicated scholarship.",
+        "Completed a handwritten-digit recognition project and a computational-finance project in English."
+      ]
+    }
+  ],
+  "research": [
+    {
+      "title": "LLM-Oriented Knowledge–Experience Dual-Track Fusion for Legal Judgment Prediction",
+      "role": "First author · Project lead",
+      "period": "Mar 2025 – Present",
+      "details": [
+        "Designed a dual-track retrieval architecture that combines case facts, statutes and similar judgments.",
+        "Used a 7B LLM to extract criminal elements, driving Milvus precedent retrieval and statute matching.",
+        "Organised multi-source evidence into the model context and called a 30B LLM for judgment prediction."
+      ]
+    },
+    {
+      "title": "Multimodal LLM Safety Alignment",
+      "role": "Master's research topic",
+      "period": "2026 – Present",
+      "details": [
+        "Studying safety alignment methods for multimodal large language models."
+      ]
+    },
+    {
+      "title": "Government Service Question Answering System",
+      "role": "Project lead",
+      "period": "Mar 2024 – Jul 2026",
+      "details": [
+        "Translated government-service queries and policy questions into system requirements and delivery milestones.",
+        "Built the backend and LLM integration with LangChain, and validated the flow through a FastAPI + Web prototype."
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "title": "First-author paper on LLM-based legal judgment prediction",
+      "venue": "CCF BigData 2025",
+      "note": "Knowledge–experience dual-track retrieval and reasoning for judicial judgment prediction."
+    }
+  ],
+  "projects": [
+    {
+      "name": "awesome-stock-quant-skills",
+      "url": "https://github.com/Serennity007/awesome-stock-quant-skills",
+      "meta": "51 stars · 10 forks · Python · Agent Skills",
+      "details": [
+        "Built 37 original Agent Skills, 39 Python scripts and 23 investment-method reference frameworks covering screening, scoring, consensus and cost-aware backtesting.",
+        "Aligned annual reporting periods and TTM valuation fields, flagged missing data, and recorded rebalancing costs, holdings and input hashes.",
+        "170+ local behaviour tests; live AKShare 1.19.3 screening for 600519 across FY2021–2025 with a reproducible record."
+      ]
+    },
+    {
+      "name": "agent-trace",
+      "url": "https://github.com/Serennity007/agent-trace",
+      "meta": "Node.js · CLI · npm",
+      "details": [
+        "Parses local session logs from multiple coding agents and summarises token usage, cost estimates and tool calls.",
+        "Provides terminal reports and JSON output for downstream analysis."
+      ]
+    },
+    {
+      "name": "GhostTrack",
+      "url": "https://github.com/Serennity007/GhostTrack",
+      "meta": "Python · Tkinter · Security tooling",
+      "details": [
+        "Extended a domain-lookup tool with batch checks: DNS, TLS certificate expiry, HTTP status, snapshot diffing and result export.",
+        "Added pause, cancel and retry semantics for the task queue."
+      ]
+    },
+    {
+      "name": "XSS Audit Desktop",
+      "url": "https://github.com/Serennity007/xss-audit-desktop",
+      "meta": "Python · Tree-sitter · SARIF",
+      "details": [
+        "Added a static scanning engine for JS/TS/Python with rule matching, AST data-flow analysis and source-line locations.",
+        "Supports local directories and public GitHub repositories, manual review, and HTML/SARIF export."
+      ]
+    },
+    {
+      "name": "serenity-stock-rss",
+      "url": "https://github.com/Serennity007/serenity-stock-rss",
+      "meta": "TypeScript · Obsidian API · Node.js",
+      "details": [
+        "Built a finance RSS reader for Obsidian with 45 built-in sources, article-to-Markdown conversion, daily-note excerpts and OPML support.",
+        "Also built a Feishu digest tool with message deduplication, grouped cards and batched delivery."
+      ]
+    }
+  ],
+  "cli_tools": [
+    { "name": "git-format", "url": "https://github.com/Serennity007/git-format", "desc": "Format git history into Conventional Commits" },
+    { "name": "ai-commit", "url": "https://github.com/Serennity007/ai-commit", "desc": "Generate commit messages from a git diff" },
+    { "name": "agent-trace", "url": "https://github.com/Serennity007/agent-trace", "desc": "Track agent tokens, cost and tool calls" },
+    { "name": "vibe-check", "url": "https://github.com/Serennity007/vibe-check", "desc": "Score a project's AI-readiness from 0 to 100" }
+  ],
+  "experience": [
+    {
+      "company": "TAL Education (学而思)",
+      "location": "Guiyang, China",
+      "role": "Education Product Development Intern",
+      "period": "Internship",
+      "details": [
+        "Contributed to education-product development and applied AI techniques to improve the teaching experience."
+      ]
+    },
+    {
+      "company": "Rainbow Group (彩虹集团)",
+      "location": "Chengdu, China",
+      "role": "Software Development Intern",
+      "period": "Jan 2025 – Feb 2025",
+      "details": [
+        "Worked on enterprise project development and industrial software-engineering practices."
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "group": "Competition",
+      "items": [
+        "10th Huawei ICT Competition, Practice Competition · Ascend AI Track — China National First Prize; Global Third Prize",
+        "“Challenge Cup” Entrepreneurship Plan Competition — 2× University First Prize; Guizhou Provincial Third Prize"
+      ]
+    },
+    {
+      "group": "Scholarships & honours",
+      "items": [
+        "National Scholarship",
+        "Guizhou Province “Three Good Student”",
+        "Guizhou “Thousand Talents Overseas Study Programme” recipient",
+        "19th “Top 10 Quality Development College Students”",
+        "Guizhou University First-Class Scholarship ×2; Three Good Student ×2; Outstanding Communist Youth League Member ×2"
+      ]
+    },
+    {
+      "group": "Communication",
+      "items": [
+        "“FLTRP · Guocai Cup” National English Competition, Guizhou Provincial Third Prize (2024)",
+        "Guizhou “Qianshan Voice” Foreign Language Speech Competition, Third Prize",
+        "“21st Century Cup” National English Speech Competition, University Third Prize",
+        "653 hours of volunteer service"
+      ]
+    }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "Go", "Rust", "LaTeX"] },
+    { "group": "AI / ML", "items": ["PyTorch", "Transformers", "LangChain", "RAG", "MCP", "Agent Skills", "CANN", "MindSDK", "mxVision"] },
+    { "group": "Backend & DevOps", "items": ["FastAPI", "Node.js", "PostgreSQL", "Docker", "GitHub Actions"] },
+    { "group": "Frontend", "items": ["React", "Next.js", "Vue", "Tailwind CSS"] }
+  ],
+  "languages": [
+    { "name": "Chinese", "level": "Native" },
+    { "name": "English", "level": "IELTS 6.5 · CET-6 572" }
+  ]
+}
