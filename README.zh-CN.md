@@ -4,6 +4,8 @@
 
 # 梁正涛 · Liang Zhengtao
 
+### 一页。三语。没有废话。
+
 **AI 研究 · LLM Agent · RAG · 开源工程**
 
 [![GitHub followers](https://img.shields.io/github/followers/Serennity007?style=flat-square&logo=github&color=00d4ff)](https://github.com/Serennity007)

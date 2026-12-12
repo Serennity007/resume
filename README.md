@@ -4,6 +4,8 @@
 
 # Liang Zhengtao · 梁正涛
 
+### One page. Three languages. Zero fluff.
+
 **AI Research · LLM Agents · RAG · Open Source**
 
 [![GitHub followers](https://img.shields.io/github/followers/Serennity007?style=flat-square&logo=github&color=00d4ff)](https://github.com/Serennity007)

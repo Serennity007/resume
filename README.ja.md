@@ -4,6 +4,8 @@
 
 # Liang Zhengtao · 梁正涛
 
+### 1 ページ、3 言語、無駄なし。
+
 **AI 研究 · LLM エージェント · RAG · オープンソース**
 
 [![GitHub followers](https://img.shields.io/github/followers/Serennity007?style=flat-square&logo=github&color=00d4ff)](https://github.com/Serennity007)
