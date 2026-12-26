@@ -14,7 +14,7 @@
 [![PDF](https://img.shields.io/badge/PDF-下载-22c55e?style=flat-square&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
 [![Portfolio](https://img.shields.io/badge/个人主页-访问-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://serennity007.github.io/Serennity007-portfolio/)
 
-> 北京理工大学人工智能学院**智能科学与技术**学术硕士（2026 → 2029），研究方向为智能体协作、智能体安全与多模态大模型安全。**大语言模型司法判决预测**方向一作研究。本科加权排名 **1/69**、GPA **4.14/5**。维护 **355 个公开仓库**，包括一个 **51 Star** 的 Agent Skills 项目和 4 个 npm CLI 工具。
+> AI 研究者与开源开发者，关注智能体协作、智能体安全与多模态大模型安全。**大语言模型司法判决预测**方向一作研究。本科加权排名 **1/69**、GPA **4.14/5**。维护 **355 个公开仓库**，包括 **51 Star** 的 Agent Skills 项目、4 个 npm CLI 工具，以及 Agent Memory / Agent Evals 双语合集。
 
 **下载：** [PDF 简历](resume.pdf) · [可打印网页版](index.html) · [JSON 数据](data/resume.json) · [个人主页](https://serennity007.github.io/Serennity007-portfolio/) · [博客](https://github.com/Serennity007/blog)
 
@@ -35,14 +35,6 @@
 ---
 
 ## 教育背景
-
-### 北京理工大学
-
-**智能科学与技术 · 学术硕士** · 2026.09 – 2029.06（预计）
-
-- 人工智能学院。
-- 研究方向：智能体协作、智能体安全、多模态大模型安全。
-- 人工智能学院研究生会主席。
 
 ### 贵州大学
 
@@ -75,7 +67,7 @@
 
 ### 多模态大语言模型安全对齐
 
-*硕士阶段研究课题 · 2026 – 至今*
+*自主研究课题 · 2026 – 至今*
 
 - 围绕多模态大模型的安全对齐方法展开研究。
 

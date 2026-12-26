@@ -13,7 +13,7 @@
 [![PDF](https://img.shields.io/badge/PDF-download-22c55e?style=flat-square&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
 [![Portfolio](https://img.shields.io/badge/portfolio-visit-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://serennity007.github.io/Serennity007-portfolio/)
 
-> 北京理工大学 人工智能学院の修士課程（2026 → 2029）に在籍し、エージェント協調・エージェントセキュリティ・マルチモーダル LLM の安全性を研究しています。**LLM による司法判決予測**の筆頭著者研究。学部では **1/69**、GPA **4.14/5**。GitHub で **355 個の公開リポジトリ**、**51 Star** の Agent Skills プロジェクト、4 つの npm CLI ツールを維持しています。
+> AI 研究者・オープンソース開発者として、エージェント協調・エージェントセキュリティ・マルチモーダル LLM の安全性に取り組んでいます。**LLM による司法判決予測**の筆頭著者研究。学部では **1/69**、GPA **4.14/5**。GitHub で **355 個の公開リポジトリ**、**51 Star** の Agent Skills プロジェクト、4 つの npm CLI ツール、Agent Memory / Agent Evals のバイリンガル合集を維持しています。
 
 **ダウンロード：** [PDF](resume.pdf) · [印刷用 HTML](index.html) · [JSON](data/resume.json) · [ポートフォリオ](https://serennity007.github.io/Serennity007-portfolio/)
 
@@ -34,14 +34,6 @@
 ---
 
 ## 学歴
-
-### 北京理工大学
-
-**知能科学技術 · 修士課程** · 2026.09 – 2029.06（見込み）
-
-- 人工智能学院。
-- 研究：エージェント協調、エージェントセキュリティ、マルチモーダル LLM の安全性。
-- 人工智能学院 大学院生会 会長。
 
 ### 貴州大学
 
@@ -74,7 +66,7 @@
 
 ### マルチモーダル LLM の安全アライメント
 
-*修士研究テーマ · 2026 – 現在*
+*自主研究テーマ · 2026 – 現在*
 
 - マルチモーダル大規模言語モデルの安全アライメント手法を研究。
 

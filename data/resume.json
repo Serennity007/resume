@@ -2,31 +2,33 @@
   "basics": {
     "name": "Liang Zhengtao",
     "name_zh": "梁正涛",
-    "label": "AI Research · LLM Agents · RAG · Open Source",
+    "label": "AI Researcher · Open-Source Developer · LLM Agents · RAG",
     "email": "1392452425a@gmail.com",
     "phone": "+86 176 8426 9881",
     "location": "Beijing, China",
     "github": "https://github.com/Serennity007",
     "website": "https://serennity007.github.io/Serennity007-portfolio/",
-    "summary": "M.S. student in Intelligent Science & Technology at Beijing Institute of Technology, working on agent collaboration, agent security and multimodal LLM safety. First-author research on LLM-based legal judgment prediction. Ranked 1/69 in my undergraduate major with a 4.14/5 GPA. I maintain 355 public repositories, including a 51-star Agent Skills project and four npm CLI tools."
+    "summary": "AI researcher and open-source developer working on agent collaboration, agent security and multimodal LLM safety. First-author research on LLM-based legal judgment prediction. Ranked 1/69 in my undergraduate major with a 4.14/5 GPA. I maintain 355 public repositories, including a 51-star Agent Skills project, four npm CLI tools and bilingual awesome lists for agent memory and agent evaluation."
   },
   "stats": [
-    { "value": "1 / 69", "label": "Undergraduate rank" },
-    { "value": "4.14 / 5", "label": "GPA" },
-    { "value": "355", "label": "Public repositories" },
-    { "value": "51 ★", "label": "Flagship project" }
+    {
+      "value": "1 / 69",
+      "label": "Undergraduate rank"
+    },
+    {
+      "value": "4.14 / 5",
+      "label": "GPA"
+    },
+    {
+      "value": "355",
+      "label": "Public repositories"
+    },
+    {
+      "value": "51 ★",
+      "label": "Flagship project"
+    }
   ],
   "education": [
-    {
-      "school": "Beijing Institute of Technology",
-      "school_zh": "北京理工大学",
-      "degree": "M.S. in Intelligent Science & Technology",
-      "period": "Sep 2026 – Jun 2029 (expected)",
-      "details": [
-        "School of Artificial Intelligence; research on agent collaboration, agent security and multimodal LLM safety.",
-        "Chair of the Graduate Student Union, School of Artificial Intelligence."
-      ]
-    },
     {
       "school": "Guizhou University",
       "school_zh": "贵州大学",
@@ -62,7 +64,7 @@
     },
     {
       "title": "Multimodal LLM Safety Alignment",
-      "role": "Master's research topic",
+      "role": "Independent research",
       "period": "2026 – Present",
       "details": [
         "Studying safety alignment methods for multimodal large language models."
@@ -134,10 +136,26 @@
     }
   ],
   "cli_tools": [
-    { "name": "git-format", "url": "https://github.com/Serennity007/git-format", "desc": "Format git history into Conventional Commits" },
-    { "name": "ai-commit", "url": "https://github.com/Serennity007/ai-commit", "desc": "Generate commit messages from a git diff" },
-    { "name": "agent-trace", "url": "https://github.com/Serennity007/agent-trace", "desc": "Track agent tokens, cost and tool calls" },
-    { "name": "vibe-check", "url": "https://github.com/Serennity007/vibe-check", "desc": "Score a project's AI-readiness from 0 to 100" }
+    {
+      "name": "git-format",
+      "url": "https://github.com/Serennity007/git-format",
+      "desc": "Format git history into Conventional Commits"
+    },
+    {
+      "name": "ai-commit",
+      "url": "https://github.com/Serennity007/ai-commit",
+      "desc": "Generate commit messages from a git diff"
+    },
+    {
+      "name": "agent-trace",
+      "url": "https://github.com/Serennity007/agent-trace",
+      "desc": "Track agent tokens, cost and tool calls"
+    },
+    {
+      "name": "vibe-check",
+      "url": "https://github.com/Serennity007/vibe-check",
+      "desc": "Score a project's AI-readiness from 0 to 100"
+    }
   ],
   "experience": [
     {
@@ -188,13 +206,59 @@
     }
   ],
   "skills": [
-    { "group": "Languages", "items": ["Python", "TypeScript", "JavaScript", "Go", "Rust", "LaTeX"] },
-    { "group": "AI / ML", "items": ["PyTorch", "Transformers", "LangChain", "RAG", "MCP", "Agent Skills", "CANN", "MindSDK", "mxVision"] },
-    { "group": "Backend & DevOps", "items": ["FastAPI", "Node.js", "PostgreSQL", "Docker", "GitHub Actions"] },
-    { "group": "Frontend", "items": ["React", "Next.js", "Vue", "Tailwind CSS"] }
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "Go",
+        "Rust",
+        "LaTeX"
+      ]
+    },
+    {
+      "group": "AI / ML",
+      "items": [
+        "PyTorch",
+        "Transformers",
+        "LangChain",
+        "RAG",
+        "MCP",
+        "Agent Skills",
+        "CANN",
+        "MindSDK",
+        "mxVision"
+      ]
+    },
+    {
+      "group": "Backend & DevOps",
+      "items": [
+        "FastAPI",
+        "Node.js",
+        "PostgreSQL",
+        "Docker",
+        "GitHub Actions"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "Vue",
+        "Tailwind CSS"
+      ]
+    }
   ],
   "languages": [
-    { "name": "Chinese", "level": "Native" },
-    { "name": "English", "level": "IELTS 6.5 · CET-6 572" }
+    {
+      "name": "Chinese",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "IELTS 6.5 · CET-6 572"
+    }
   ]
 }

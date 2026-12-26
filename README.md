@@ -14,7 +14,7 @@
 [![Resume PDF](https://img.shields.io/badge/PDF-download-22c55e?style=flat-square&logo=adobeacrobatreader&logoColor=white)](resume.pdf)
 [![Portfolio](https://img.shields.io/badge/portfolio-visit-00d4ff?style=flat-square&logo=googlechrome&logoColor=white)](https://serennity007.github.io/Serennity007-portfolio/)
 
-> M.S. student in Intelligent Science & Technology at **Beijing Institute of Technology** (2026 → 2029), working on agent collaboration, agent security and multimodal LLM safety. First-author research on **LLM-based legal judgment prediction**. Ranked **1/69** in my undergraduate major with a **4.14/5** GPA. I maintain **355 public repositories**, including a **51-star** Agent Skills project and four npm CLI tools.
+> AI researcher and open-source developer working on agent collaboration, agent security and multimodal LLM safety. First-author research on **LLM-based legal judgment prediction**. Ranked **1/69** in my undergraduate major with a **4.14/5** GPA. I maintain **355 public repositories**, including a **51-star** Agent Skills project, four npm CLI tools and bilingual awesome lists for agent memory and agent evaluation.
 
 **Download:** [PDF](resume.pdf) · [Print-ready HTML](index.html) · [JSON data](data/resume.json) · [Portfolio](https://serennity007.github.io/Serennity007-portfolio/) · [Blog](https://github.com/Serennity007/blog)
 
@@ -35,14 +35,6 @@
 ---
 
 ## Education
-
-### Beijing Institute of Technology · 北京理工大学
-
-**M.S. in Intelligent Science & Technology** · Sep 2026 – Jun 2029 (expected)
-
-- School of Artificial Intelligence.
-- Research: agent collaboration, agent security, multimodal LLM safety.
-- Chair of the Graduate Student Union, School of Artificial Intelligence.
 
 ### Guizhou University · 贵州大学
 
@@ -75,7 +67,7 @@
 
 ### Multimodal LLM Safety Alignment
 
-*Master's research topic · 2026 – Present*
+*Independent research · 2026 – Present*
 
 - Studying safety alignment methods for multimodal large language models.
 
